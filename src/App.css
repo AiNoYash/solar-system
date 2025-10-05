@@ -1,0 +1,9 @@
+.planet-label {
+  color: rgb(255, 255, 255);
+  font-family: sans-serif;
+  font-size: 14px;
+  background: #00000088; /* Black with some transparency */
+  padding: 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap; /* Prevents the name from wrapping to a new line */
+}
